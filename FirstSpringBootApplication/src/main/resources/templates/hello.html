@@ -1,0 +1,21 @@
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+	<title>Une page</title>
+</head>
+
+<body>
+	<h1>Hello <span th:text="${nom}" /></h1>
+	<h2><span th:text="${date}" /> </h2>
+	<form th:action="@{send}" method="post">
+
+		name: <input type="text" name="nom" />
+
+		<input type="submit" value="send">
+
+
+
+	</form>
+</body>
+
+</html>
